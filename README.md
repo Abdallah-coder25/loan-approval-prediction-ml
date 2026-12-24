@@ -39,4 +39,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
 The improved model achieved approximately 81.19% accuracy on the provided test dataset.
 
 ## Author
-[Your Name]
+[Abdallah Chebbo]
