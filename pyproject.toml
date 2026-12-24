@@ -1,0 +1,12 @@
+[project]
+name = "loan-approval-prediction"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "kde>=0.0.3",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.2",
+    "seaborn>=0.13.2",
+]
